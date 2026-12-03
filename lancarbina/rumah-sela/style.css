@@ -253,10 +253,12 @@ details p { font-size: var(--step-body); color: var(--ink); max-width: 44ch; mar
 @media (max-width: 860px) {
   .bar nav { gap: 14px; font-size: var(--step-body); }
   .bar .btn { min-height: 44px; padding: 0 14px; font-size: var(--step-small); }
-  .hero-foot { grid-template-columns: 1fr; }
+  .hero-foot { grid-template-columns: minmax(0, 1fr); }
+  .seg button { padding: 0 12px; }
+  .panel-title { white-space: normal; max-width: 100%; font-size: var(--step-body); }
   .hero-controls { grid-column: 1; grid-row: auto; justify-self: start; justify-items: start; margin: 0 0 14px; }
   .hero-line { font-size: var(--step-body); margin-bottom: 14px; }
-  .name { font-size: 22vw; }
+  .name { font-size: 16.5vw; }
   .intro { grid-template-columns: 1fr; row-gap: 48px; }
   .statement, .intro-fig { grid-column: 1; }
   .showcase h2 { margin-left: var(--m); font-size: var(--step-head); margin-bottom: 32px; }

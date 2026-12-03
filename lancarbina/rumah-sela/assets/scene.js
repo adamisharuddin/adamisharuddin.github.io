@@ -686,7 +686,7 @@ export async function createScene(canvas, opts = {}) {
       lampLights.forEach(l => scene.remove(l)); lampLights.length = 0;
       await loadCustom(BASE + spec.dae);
       current.model = key;
-      if (!opts.still) frameCustom(-0.5, 0.1, opts.small ? 0.95 : 0.72, opts.small ? 0 : -0.12, opts.small ? 0.45 : 0.12);
+      if (!opts.still) frameCustom(-0.5, 0.1, opts.small ? 1.35 : 0.72, opts.small ? 0 : -0.12, opts.small ? 0.05 : 0.12);
       return;
     }
     if (house) { scene.remove(house); }
