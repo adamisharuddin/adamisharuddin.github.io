@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LancarBina · Harga kit pelancaran projek rumah</title>
+<meta name="description" content="3D rumah yang realistik, website dan kit iklan untuk kontraktor yang melancar projek rumah baru. RM 3,000 untuk satu rumah, RM 4,500 untuk tiga.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lancarbina.css">
+</head>
+<body>
+
+<header class="bar">
+  <a class="mark" href="#">LancarBina</a>
+  <nav aria-label="Utama">
+    <a href="#harga">Harga</a>
+    <a href="#contoh">Contoh</a>
+    <a href="#soalan">Soalan</a>
+    <a class="btn btn-sm" href="#harga">Kira harga</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="h1">
+  <h1 id="h1" class="hero-line">
+    <span class="half half-a"><span>Rumah anda,</span></span>
+    <span class="reel" aria-hidden="true">
+      <img src="rumah-sela/assets/img/reel-lme1.jpg" width="1600" height="900" alt="" class="on">
+      <img src="rumah-sela/assets/img/rimbun-petang.jpg" width="1200" height="1500" alt="" loading="lazy">
+      <img src="rumah-sela/assets/img/lme1-senja.jpg" width="2400" height="1350" alt="" loading="lazy">
+      <img src="rumah-sela/assets/img/bayu-depan.jpg" width="1200" height="1500" alt="" loading="lazy">
+    </span>
+    <span class="half half-b"><span>siap dijual.</span></span>
+  </h1>
+  <div class="hero-foot">
+    <p class="lead">3D rumah yang realistik, website dan kit iklan untuk kontraktor yang melancar projek rumah baru. RM 3,000 untuk satu rumah.</p>
+    <a class="btn" href="#harga">Kira harga projek anda</a>
+  </div>
+</section>
+
+<section class="quote" id="harga" aria-labelledby="h-harga">
+  <div class="quote-text">
+    <h2 id="h-harga" data-in>Kira harga anda</h2>
+    <p class="para" data-in>Setiap projek bermula dengan satu rumah: website, 3D yang boleh dipusing dan kit iklan. Tambah rumah lain dari pelan anda, atau variasi rumah yang sama.</p>
+    <form class="opts" id="opts" data-in data-ui>
+      <div class="opt">
+        <p class="opt-name" id="l-n">Bilangan rumah<span>Tiga rumah dikira sebagai pakej, RM 4,500.</span></p>
+        <div class="step" role="group" aria-labelledby="l-n">
+          <button type="button" data-k="n" data-d="-1" aria-label="Kurang rumah">−</button>
+          <output id="o-n">1</output>
+          <button type="button" data-k="n" data-d="1" aria-label="Tambah rumah">+</button>
+        </div>
+      </div>
+      <div class="opt">
+        <p class="opt-name" id="l-v">Variasi<span>Rumah yang sama dengan fasad, warna atau satu bilik berbeza.</span></p>
+        <div class="step" role="group" aria-labelledby="l-v">
+          <button type="button" data-k="v" data-d="-1" aria-label="Kurang variasi">−</button>
+          <output id="o-v">0</output>
+          <button type="button" data-k="v" data-d="1" aria-label="Tambah variasi">+</button>
+        </div>
+      </div>
+      <label class="opt check">
+        <span class="opt-name">Jagaan bulanan<span>Hosting, kemas kini harga dan model, laporan Pixel setiap bulan.</span></span>
+        <input type="checkbox" id="care">
+        <span class="box" aria-hidden="true"></span>
+      </label>
+    </form>
+  </div>
+  <div class="slip-wrap">
+    <div class="slip" aria-live="polite" data-ui>
+      <p class="slip-name">Sebut harga</p>
+      <p class="slip-sub">LancarBina untuk projek anda</p>
+      <ul class="rows" id="rows"></ul>
+      <div class="slip-bar"></div>
+      <p class="total"><span>Jumlah</span><span>RM <b id="total">3,000</b></span></p>
+      <p class="monthly" id="monthly" hidden>dan RM 120 sebulan untuk jagaan</p>
+      <p class="slip-note">Sekali bayar. Domain dan hosting tahun pertama termasuk.</p>
+      <a class="btn btn-block" id="sendQuote" href="#" target="_blank" rel="noopener">Hantar di WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="inc" aria-labelledby="h-inc">
+  <h2 id="h-inc" data-in>Dalam setiap rumah</h2>
+  <dl class="inc-list">
+    <div data-in><dt>3D yang boleh dipusing</dt><dd>Pembeli pusing rumah di telefon, tukar waktu pagi, petang dan senja, dan tukar antara model.</dd></div>
+    <div data-in><dt>Render untuk iklan</dt><dd>Gambar 1:1, 4:5 dan 9:16 untuk Facebook, Instagram dan TikTok, dari sudut yang anda pilih.</dd></div>
+    <div data-in><dt>Website sehingga 5 halaman</dt><dd>Model, harga, proses, soalan dan borang semak tapak. Domain dan hosting tahun pertama termasuk.</dd></div>
+    <div data-in><dt>Butang WhatsApp dan Meta Pixel</dt><dd>Borang menyediakan mesej lengkap ke WhatsApp anda. Pixel dipasang supaya iklan boleh diukur.</dd></div>
+  </dl>
+</section>
+
+<section class="zoom" id="contoh" aria-labelledby="h-zoom">
+  <div class="zoom-stage">
+    <h2 id="h-zoom" class="zoom-h"><span class="zh-a">Satu rumah,</span> <span class="zh-b">tiga jarak.</span></h2>
+    <div class="zoom-frame">
+      <img id="zoomImg" src="rumah-sela/assets/img/lme1-petang.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="Render LME-1 pada waktu petang: rumah setingkat dengan serambi bergable, tiang kelabu dan dinding kayu.">
+    </div>
+    <p class="zoom-cap">Ini fail SketchUp sebenar yang dirender dengan bahan dan cahaya langit sebenar. <a href="rumah-sela/">Buka demo Rumah Sela</a> dan pusing sendiri.</p>
+  </div>
+  <div class="zoom-marks" aria-hidden="true"><i data-z="0"></i><i data-z="1"></i><i data-z="2"></i></div>
+</section>
+
+<section class="verbs" aria-label="Proses">
+  <div class="verb" style="--img:url('rumah-sela/assets/img/d-udara.jpg')">
+    <img src="rumah-sela/assets/img/d-udara.jpg" width="1000" height="1250" loading="lazy" decoding="async" alt="Pandangan dari udara sebuah rumah setingkat di atas lot berumput.">
+    <p class="verb-word" aria-hidden="true">Hantar</p>
+    <p class="verb-line"><b>Hantar.</b> Pelan lantai, lukisan elevation atau fail SketchUp. Satu mesej WhatsApp pun cukup untuk mula.</p>
+  </div>
+  <div class="verb">
+    <img src="rumah-sela/assets/img/lme1-serambi.jpg" width="1000" height="1250" loading="lazy" decoding="async" alt="Serambi bergable LME-1 dengan dinding kayu dan pintu kaca.">
+    <p class="verb-word" aria-hidden="true">Bina</p>
+    <p class="verb-line"><b>Bina.</b> Kami bina rumah dalam 3D dengan genting, plaster, kayu dan kaca. Dua pusingan semakan setiap rumah.</p>
+  </div>
+  <div class="verb">
+    <img src="rumah-sela/assets/img/hero-lme1.jpg" width="2400" height="1350" loading="lazy" decoding="async" alt="LME-1 pada waktu pagi di halaman berumput.">
+    <p class="verb-word" aria-hidden="true">Lancar</p>
+    <p class="verb-line"><b>Lancar.</b> Website naik dalam 7 hari bekerja, dengan 3D, borang ke WhatsApp dan Meta Pixel.</p>
+  </div>
+  <div class="verb">
+    <img src="rumah-sela/assets/img/lme1-senja.jpg" width="2400" height="1350" loading="lazy" decoding="async" alt="LME-1 pada waktu senja dengan tingkap bercahaya.">
+    <p class="verb-word" aria-hidden="true">Jual</p>
+    <p class="verb-line"><b>Jual.</b> Iklan membawa pembeli terus ke WhatsApp anda, dengan model dan bajet mereka sudah tertulis.</p>
+  </div>
+</section>
+
+<section class="faq" id="soalan" aria-labelledby="h-faq">
+  <h2 id="h-faq" data-in>Soalan kontraktor</h2>
+  <div class="qs">
+    <details><summary>Saya tiada fail 3D. Boleh?</summary><p>Boleh. Pelan lantai dan lukisan elevation dalam PDF atau gambar pun cukup. Fail SketchUp mempercepatkan kerja.</p></details>
+    <details><summary>Berapa lama siap?</summary><p>7 hari bekerja untuk website dan rumah pertama. Tambah 3 hari bekerja bagi setiap rumah lain.</p></details>
+    <details><summary>Berapa kali boleh ubah?</summary><p>Dua pusingan semakan untuk setiap rumah. Pusingan seterusnya dikira ikut kerja, dan kami beritahu harganya dulu.</p></details>
+    <details><summary>Selepas tahun pertama, apa kosnya?</summary><p>Jagaan bulanan RM 120, atau hosting dan domain sahaja pada RM 400 setahun.</p></details>
+    <details><summary>Siapa yang jalankan iklan?</summary><p>Kami sediakan render iklan dan pasang Meta Pixel. Bajet iklan dan pengurusan kempen tidak termasuk.</p></details>
+    <details><summary>Kawasan mana?</summary><p>Kami bekerja dalam talian. Fokus awal kami Kelantan, Terengganu, Sabah dan Sarawak.</p></details>
+  </div>
+</section>
+
+<section class="close" aria-labelledby="h-close">
+  <h2 id="h-close" data-in>Rumah baru?<br>Jom lancar.</h2>
+  <div class="close-foot">
+    <p>Hantar pelan atau fail SketchUp. Kami balas dengan sebut harga dalam satu hari bekerja.</p>
+    <a class="btn btn-tall" href="https://wa.me/60123456789?text=Salam%20LancarBina%2C%20saya%20mahu%20lancar%20projek%20rumah." target="_blank" rel="noopener">WhatsApp kami</a>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <p><b>LancarBina</b><br>Kit pelancaran projek rumah untuk kontraktor dan pemaju kecil.</p>
+    <p>Isnin hingga Sabtu<br>9 pagi hingga 6 petang</p>
+    <a class="top" href="#">Ke atas</a>
+  </div>
+  <a class="foot-contact" href="https://wa.me/60123456789" target="_blank" rel="noopener">WhatsApp kami</a>
+  <div class="foot-meta">
+    <p><a href="#harga">Harga</a> · <a href="rumah-sela/">Demo Rumah Sela</a> · <a href="#soalan">Soalan</a></p>
+    <p>Tekstur dan langit: Poly Haven, CC0</p>
+    <p>Kota Bharu, 2026</p>
+  </div>
+</footer>
+
+<script src="lancarbina.js" defer></script>
+</body>
+</html>
