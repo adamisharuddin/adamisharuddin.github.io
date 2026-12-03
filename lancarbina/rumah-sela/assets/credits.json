@@ -1,0 +1,50 @@
+[
+ {
+  "file": "assets/menuai-padi-di-kelantan.jpg",
+  "media": "image",
+  "ref": "commons:61464049",
+  "title": "Menuai padi di Kelantan",
+  "creator": "Zamwan",
+  "creatorUrl": null,
+  "date": "2009-03-18",
+  "license": "CC BY-SA 4.0",
+  "licenseCode": "by-sa",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "creditRequired": true,
+  "page": "https://commons.wikimedia.org/wiki/File:Menuai_padi_di_Kelantan.jpg",
+  "via": "Wikimedia Commons",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Menuai_padi_di_Kelantan.jpg/1920px-Menuai_padi_di_Kelantan.jpg",
+  "width": 1920,
+  "height": 1440,
+  "bytes": 699816,
+  "credit": "\"Menuai padi di Kelantan\" by Zamwan, CC BY-SA 4.0, via Wikimedia Commons",
+  "notes": [
+   "Share-alike: an altered version (recoloured, combined with other pictures) must be shared under the same licence."
+  ],
+  "saved": "2026-12-03T23:12:22.955Z"
+ },
+ {
+  "file": "assets/istana-jahar-kota-bharu.jpg",
+  "media": "image",
+  "ref": "openverse:bc4be9c5-1b43-4780-9737-59a120f3bd4a",
+  "title": "Istana Jahar, Kota Bharu",
+  "creator": "Comelote",
+  "creatorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Comelote&action=edit&redlink=1",
+  "date": null,
+  "license": "CC BY-SA 4.0",
+  "licenseCode": "by-sa",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "creditRequired": true,
+  "page": "https://commons.wikimedia.org/w/index.php?curid=43203039",
+  "via": "Wikimedia Commons",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Istana_Jahar%2C_Kota_Bharu.jpg/1920px-Istana_Jahar%2C_Kota_Bharu.jpg",
+  "width": 1920,
+  "height": 1440,
+  "bytes": 697032,
+  "credit": "\"Istana Jahar, Kota Bharu\" by Comelote, CC BY-SA 4.0, via Wikimedia Commons",
+  "notes": [
+   "Share-alike: an altered version (recoloured, combined with other pictures) must be shared under the same licence."
+  ],
+  "saved": "2026-12-03T23:12:23.346Z"
+ }
+]

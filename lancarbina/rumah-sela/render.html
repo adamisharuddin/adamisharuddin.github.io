@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><title>render</title>
+<style>html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./assets/vendor/three.module.min.js","three/addons/":"./assets/vendor/addons/"}}</script>
+</head><body><canvas id="c"></canvas>
+<script type="module">
+import { createScene } from './assets/scene.js';
+const q = new URLSearchParams(location.search);
+const w = +q.get('w') || 1600, h = +q.get('h') || 1000;
+const c = document.getElementById('c'); c.style.width = w + 'px'; c.style.height = h + 'px';
+try {
+const s = await createScene(c, { still: true, pixelRatio: 1, shadowSize: 4096, fov: +q.get('fov') || 32,
+  model: q.get('model') || 'rona', mood: q.get('mood') || 'pagi', view: q.get('view') || 'hero',
+  stage: q.has('stage') ? +q.get('stage') : 5, roof: q.get('roof') || undefined, width: w, height: h });
+if (q.get('dae')) { const info = await s.loadCustom(q.get('dae')); window.__info = info; s.frameCustom(+(q.get('az') ?? -0.6), +(q.get('el') ?? 0.18), +(q.get('dist') ?? 1), +(q.get('tx') ?? 0), +(q.get('ty') ?? 0.38)); }
+s.resize(); s.render(); await new Promise(r => setTimeout(r, 300)); s.render();
+window.__done = true;
+} catch (e) { window.__err = String(e.stack || e); }
+</script></body></html>
