@@ -136,22 +136,15 @@ function createStudio(T){
  }
  async function loadLME(){
   if(lmeTpl)return lmeTpl;
-  const {ColladaLoader}=await import('three/addons/loaders/ColladaLoader.js');
-  const dae=await new ColladaLoader().loadAsync('./assets/models/lme1/LME-1_reduced.dae');
-  const house=dae.scene, drop=[];
-  house.updateMatrixWorld(true);
+  const [{GLTFLoader},{MeshoptDecoder}]=await Promise.all([import('three/addons/loaders/GLTFLoader.js'),import('three/addons/libs/meshopt_decoder.module.js')]);
+  const gltf=await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync('./assets/models/lme1/lme1.glb');
+  const house=gltf.scene;
   house.traverse((o)=>{
-   if(o.isLine||o.isLineSegments||o.isPoints){drop.push(o);return}
    if(!o.isMesh)return;
    o.castShadow=true;o.receiveShadow=true;
-   const conv=(m)=>{if(m.opacity<1||m.transparent)return mats.glass;
-    const s=new T.MeshStandardMaterial({color:m.color,map:m.map||null,roughness:.84,side:T.DoubleSide});
-    if(s.map)s.map.colorSpace=T.SRGBColorSpace;s.userData.lme=true;return s};
+   const conv=(m)=>(m.transparent||m.opacity<1)?mats.glass:m;
    o.material=Array.isArray(o.material)?o.material.map(conv):conv(o.material);
   });
-  drop.forEach((o)=>o.parent.remove(o));
-  const lm=T.DefaultLoadingManager;
-  await new Promise((r)=>{const t0=Date.now();const ck=()=>(lm.itemsLoaded>=lm.itemsTotal||Date.now()-t0>15000)?r():setTimeout(ck,80);ck()});
   const wrap=new T.Group();wrap.add(house);
   const bb=new T.Box3().setFromObject(house), sz=bb.getSize(new T.Vector3()), k=10.2/Math.max(sz.x,sz.z);
   house.scale.multiplyScalar(k);
