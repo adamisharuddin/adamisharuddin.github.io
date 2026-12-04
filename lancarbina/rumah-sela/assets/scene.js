@@ -686,7 +686,7 @@ export async function createScene(canvas, opts = {}) {
       lampLights.forEach(l => scene.remove(l)); lampLights.length = 0;
       await loadCustom(BASE + spec.dae);
       current.model = key;
-      if (!opts.still) frameCustom(-0.5, 0.1, opts.small ? 1.35 : 0.72, opts.small ? 0 : -0.12, opts.small ? 0.05 : 0.12);
+      if (!opts.still) frameCustom(...(opts.frame || [-0.5, 0.1, opts.small ? 1.35 : 0.72, opts.small ? 0 : -0.12, opts.small ? 0.05 : 0.12]));
       return;
     }
     if (house) { scene.remove(house); }
@@ -703,7 +703,7 @@ export async function createScene(canvas, opts = {}) {
       }
     });
     if (current.mood) { const m = MOODS[current.mood]; for (const l of lampLights) l.intensity = m.lamps * 6; }
-    if (controls && current.model && MODELS[current.model]?.dae) { controls.minDistance = 12; controls.maxDistance = 42; setView('hero'); }
+    if (controls && current.model && MODELS[current.model]?.dae) { controls.minDistance = 12; controls.maxDistance = 42; setView(opts.houseView || 'hero'); }
     Object.assign(current, { model: key, stage, roof: roof ?? current.roof ?? 'konkrit' });
   }
 
@@ -716,6 +716,7 @@ export async function createScene(canvas, opts = {}) {
     back:    { pos: [-14, 3.2, -20], target: [0, 2.6, 0] },
     low:     { pos: [-9, 1.0, 14], target: [2, 3.6, 0] },
     stage:   { pos: [-21, 14, 25], target: [1.5, 1.0, 0] },
+    card:    { pos: [-25, 7.5, 32], target: [2, 1.4, 0] },
     roof:    { pos: [-8, 6.5, 9], target: [-2, 4.2, 0] },
     window:  { pos: [-9.5, 2.2, 5.5], target: [-6.3, 1.9, -1.5] },
     plinth:  { pos: [-11, 1.1, 5.5], target: [-6.4, 0.9, -1.5] },
